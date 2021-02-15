@@ -9,7 +9,7 @@ Reference: <https://github.com/PX4/PX4-Devguide/issues/398>
 cp -r Tools/sitl_gazebo/models/typhoon_h480 Tools/sitl_gazebo/models/typhoon_ctrlalloc
 ```
 
-- Under `Tools/sitl_gazebo/models/typhoon_ctrlalloc`, rename all filenames that contain `typhoon_h480` to `typhoon_ctrlalloc`
+- Under `Tools/sitl_gazebo/models/typhoon_ctrlalloc`, rename `typhoon_h480.sdf.jinja` to `typhoon_ctrlalloc.sdf.jinja`
 - Copy over the default world for typhoon_h480:
 
 ```bash
